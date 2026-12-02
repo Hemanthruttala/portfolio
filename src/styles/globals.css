@@ -1,0 +1,173 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-navy-950: #0a0e1a;
+  --color-navy-900: #0d1224;
+  --color-navy-800: #131a30;
+  --color-navy-700: #1a2340;
+  --color-navy-600: #243052;
+  --color-glass-dark: rgba(13, 18, 36, 0.7);
+  --color-glass-light: rgba(255, 255, 255, 0.84);
+  --color-glass-border-dark: rgba(99, 130, 255, 0.12);
+  --color-glass-border-light: rgba(59, 130, 246, 0.16);
+  --color-electric-blue: #3b82f6;
+  --color-royal-blue: #2563eb;
+  --color-electric-violet: #8b5cf6;
+  --color-electric-cyan: #06b6d4;
+  --color-electric-magenta: #d946ef;
+  --color-electric-pink: #ec4899;
+}
+
+/* Unified theme tokens */
+:root {
+  --accent-electric-blue: #3b82f6;
+  --accent-royal-blue: #2563eb;
+  --accent-violet: #8b5cf6;
+  --accent-cyan: #06b6d4;
+}
+
+/* Prevent flash of wrong theme */
+html {
+  background-color: #0a0e1a;
+}
+html.dark {
+  --theme-bg: #0a0e1a;
+  --theme-surface: rgba(13, 18, 36, 0.7);
+  --theme-text: #f1f5f9;
+  --theme-text-muted: #94a3b8;
+  --theme-border: rgba(99, 130, 255, 0.12);
+}
+html.light {
+  --theme-bg: #f6f9ff;
+  --theme-surface: rgba(255, 255, 255, 0.86);
+  --theme-text: #0d1224;
+  --theme-text-muted: #475569;
+  --theme-border: rgba(59, 130, 246, 0.16);
+  background-color: #f6f9ff;
+  color: #0d1224;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(99, 130, 255, 0.3);
+  border-radius: 4px;
+}
+.light ::-webkit-scrollbar-thumb {
+  background: rgba(100, 100, 200, 0.3);
+  border-radius: 4px;
+}
+
+/* Gradient text utility */
+.gradient-text {
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Glass card styles */
+.glass-card {
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+/* Animated gradient border */
+@keyframes border-rotate {
+  0% { --border-angle: 0deg; }
+  100% { --border-angle: 360deg; }
+}
+
+/* Glow pulse */
+@keyframes glow-pulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
+}
+.animate-glow-pulse {
+  animation: glow-pulse 3s ease-in-out infinite;
+}
+
+/* Availability dot pulse */
+@keyframes dot-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.5); opacity: 0.5; }
+}
+.animate-dot-pulse {
+  animation: dot-pulse 2s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Slow border rotation */
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.animate-spin-slow {
+  animation: spin-slow 10s linear infinite;
+}
+
+/* Light-theme cohesive glass surface */
+html.light .light-glass {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.9) 0%, rgba(240, 246, 255, 0.82) 100%);
+  box-shadow: 0 8px 28px -8px rgba(37, 99, 235, 0.1), 0 2px 10px -2px rgba(139, 92, 246, 0.06);
+}
+
+/* Particle canvas */
+#particle-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Focus visible styles */
+*:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Selection color */
+.dark ::selection {
+  background: rgba(59, 130, 246, 0.3);
+  color: #fff;
+}
+.light ::selection {
+  background: rgba(59, 130, 246, 0.2);
+  color: #1a2340;
+}
