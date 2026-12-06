@@ -17,7 +17,7 @@ const siteConfig: SiteConfig = {
   githubUrl: 'https://github.com/Hemanthruttala',
   resumePath: '/Resume.pdf',
   profileImagePath: '/images/profile-photo.jpeg',
-  logoPath: '/images/logo.png',
+  logoPath: '/images/profile-photo.jpeg',
   roles: [
     'Blockchain & Web3 Enthusiast',
     'DApp Developer',
