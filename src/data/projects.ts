@@ -48,6 +48,7 @@ const projects: Project[] = [
     title: 'INGREDIA – Ingredient Intelligence',
     description:
       'An AI-powered ingredient scanner that analyzes food and cosmetic product labels to identify potentially harmful ingredients, highlight allergens, provide safety insights, and suggest safer alternatives.',
+    image: '/images/ingredia-preview.png',
     technologies: [
       'React',
       'JavaScript',
