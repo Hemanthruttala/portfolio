@@ -15,7 +15,7 @@ const siteConfig: SiteConfig = {
   linkedinUrl:
     'https://www.linkedin.com/in/hemanth-ruttala-51a14a333?utm_source=share_via&utm_content=profile&utm_medium=member_android',
   githubUrl: 'https://github.com/Hemanthruttala',
-  resumePath: '/resume.pdf',
+  resumePath: '/Resume.pdf',
   profileImagePath: '/images/profile-photo.jpg',
   logoPath: '/images/logo.png',
   roles: [
