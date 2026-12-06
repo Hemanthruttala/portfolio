@@ -27,6 +27,7 @@ const projects: Project[] = [
     title: 'Personal Portfolio Website',
     description:
       'A responsive professional portfolio showcasing my profile, technical skills, certifications, hobbies, and projects, with interactive animations and a modern user interface.',
+    image: '/images/portfolio-preview.png',
     technologies: [
       'React',
       'TypeScript',
