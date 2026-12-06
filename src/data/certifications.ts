@@ -1,23 +1,24 @@
+
 import type { Certification } from '../types';
 
 const certifications: Certification[] = [
   {
-    id: 'cert-1',
-    name: 'Certification to be added',
-    provider: '',
-    description: 'Details will be updated once the certification is completed.',
+    id: 'oracle-foundations',
+    name: 'Oracle Certified Foundations Associate',
+    provider: 'Oracle',
+    description:
+      'Earned the Oracle Certified Foundations Associate certification, demonstrating foundational knowledge of Oracle technologies and concepts.',
+    credentialUrl:
+      'https://drive.google.com/file/d/1X0Y6Y9kgnbEDdvaeDpKXzHTs8uV5_eqn/view?usp=drivesdk',
   },
   {
-    id: 'cert-2',
-    name: 'Certification to be added',
-    provider: '',
-    description: 'Details will be updated once the certification is completed.',
-  },
-  {
-    id: 'cert-3',
-    name: 'Certification to be added',
-    provider: '',
-    description: 'Details will be updated once the certification is completed.',
+    id: 'aws-cloud-architecture',
+    name: 'AWS Academy Graduate – Cloud Architecting',
+    provider: 'AWS Academy',
+    description:
+      'Completed Cloud Architecting training covering AWS services, cloud architecture principles, infrastructure design, scalability, and security.',
+    credentialUrl:
+      'https://drive.google.com/file/d/1qgQgk95Q0a-BGImEQ0_0-CDTSMLR6Xrq/view?usp=drivesdk',
   },
 ];
 
