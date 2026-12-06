@@ -17,7 +17,7 @@ const projects: Project[] = [
       'IPFS',
     ],
     githubUrl: 'https://github.com/Hemanthruttala/SkillChain',
-    liveUrl: 'https://skill-chain-cyan.vercel.app/',
+    liveUrl: 'https://skill-chain-uc51.vercel.app/',
     status: 'completed',
     featured: true,
   },
