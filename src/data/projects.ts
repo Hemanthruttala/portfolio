@@ -1,31 +1,61 @@
+
 import type { Project } from '../types';
 
 const projects: Project[] = [
   {
-    id: 'project-1',
-    title: 'Upcoming Project',
+    id: 'skillchain',
+    title: 'SkillChain',
     description:
-      'An exciting project is in development. Details will be shared once the project reaches a presentable stage.',
-    technologies: ['React', 'TypeScript', 'Blockchain'],
-    status: 'upcoming',
+      'A blockchain-powered certificate verification platform that helps students securely store achievements, detect duplicate certificates, and share verifiable credentials with employers.',
+    technologies: [
+      'React',
+      'TypeScript',
+      'Solidity',
+      'Hardhat',
+      'Polygon',
+      'Supabase',
+      'IPFS',
+    ],
+    githubUrl: 'https://github.com/Hemanthruttala/SkillChain',
+    liveUrl: 'https://skill-chain-cyan.vercel.app/',
+    status: 'completed',
     featured: true,
   },
   {
-    id: 'project-2',
-    title: 'Upcoming Project',
+    id: 'portfolio',
+    title: 'Personal Portfolio Website',
     description:
-      'A new idea is being explored and built. Stay tuned for updates as the project takes shape.',
-    technologies: ['Solidity', 'Web3.js', 'Node.js'],
-    status: 'upcoming',
+      'A responsive professional portfolio showcasing my profile, technical skills, certifications, hobbies, and projects, with interactive animations and a modern user interface.',
+    technologies: [
+      'React',
+      'TypeScript',
+      'Vite',
+      'Framer Motion',
+      'CSS',
+      'Git',
+      'GitHub',
+      'Vercel',
+    ],
+    githubUrl: 'https://github.com/Hemanthruttala/portfolio',
+    liveUrl: 'https://portfolio-pglh-red.vercel.app/',
+    status: 'completed',
     featured: true,
   },
   {
-    id: 'project-3',
-    title: 'Upcoming Project',
+    id: 'ingredia',
+    title: 'INGREDIA – Ingredient Intelligence',
     description:
-      'Currently learning and experimenting with new technologies. This project will be added when ready.',
-    technologies: ['Python', 'DApp', 'Smart Contracts'],
-    status: 'upcoming',
+      'An AI-powered ingredient scanner that analyzes food and cosmetic product labels to identify potentially harmful ingredients, highlight allergens, provide safety insights, and suggest safer alternatives.',
+    technologies: [
+      'React',
+      'JavaScript',
+      'Tesseract.js',
+      'OCR',
+      'Chart.js',
+      'Netlify',
+    ],
+    liveUrl: 'https://dapper-sunshine-d8e26e.netlify.app/',
+    status: 'completed',
     featured: true,
   },
 ];
