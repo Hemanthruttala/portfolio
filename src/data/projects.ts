@@ -7,6 +7,7 @@ const projects: Project[] = [
     title: 'SkillChain',
     description:
       'A blockchain-powered certificate verification platform that helps students securely store achievements, detect duplicate certificates, and share verifiable credentials with employers.',
+    image: '/images/skillchain-preview.png',
     technologies: [
       'React',
       'TypeScript',
