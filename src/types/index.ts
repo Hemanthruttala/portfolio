@@ -1,63 +1,62 @@
-export interface Project {
-  id: string;
-  title: string;
-  description: string;
-  image?: string;
-  technologies: string[];
-  githubUrl?: string;
-  liveUrl?: string;
-  status: 'completed' | 'in-progress' | 'upcoming';
-  featured: boolean;
-}
 
-export interface Certification {
-  id: string;
-  name: string;
-  provider: string;
-  date?: string;
-  credentialUrl?: string;
-  image?: string;
-  description?: string;
-}
+import type { Project } from '../types';
 
-export interface Skill {
-  name: string;
-  description: string;
-  icon: string;
-}
+const projects: Project[] = [
+  {
+    id: 'skillchain',
+    title: 'SkillChain',
+    description:
+      'A blockchain-based certificate verification platform that helps students securely store achievements and enables verifiers and employers to authenticate certificates using cryptographic hashes and smart contracts.',
+    technologies: [
+      'React',
+      'TypeScript',
+      'Solidity',
+      'Blockchain',
+      'Supabase',
+      'Polygon',
+      'IPFS',
+    ],
+    githubUrl: 'https://github.com/Hemanthruttala/SkillChain',
+    liveUrl: 'https://skill-chain-cyan.vercel.app/',
+    status: 'completed',
+    featured: true,
+  },
+  {
+    id: 'portfolio',
+    title: 'Personal Portfolio Website',
+    description:
+      'A responsive personal portfolio showcasing my skills, projects, certifications, and professional profile, built with modern frontend technologies and deployed on Vercel.',
+    technologies: [
+      'React',
+      'TypeScript',
+      'Vite',
+      'Framer Motion',
+      'CSS',
+      'Git',
+      'GitHub',
+      'Vercel',
+    ],
+    githubUrl: 'https://github.com/Hemanthruttala/portfolio',
+    liveUrl: 'https://portfolio-pglh-red.vercel.app/',
+    status: 'completed',
+    featured: true,
+  },
+  {
+    id: 'ingredia',
+    title: 'INGREDIA – Ingredient Intelligence',
+    description:
+      'An AI-powered ingredient scanner that analyzes food and cosmetic product labels to identify potentially harmful ingredients, allergens, and safer alternatives.',
+    technologies: [
+      'React',
+      'JavaScript',
+      'Tesseract.js',
+      'OCR',
+      'Chart.js',
+    ],
+    liveUrl: 'https://dapper-sunshine-d8e26e.netlify.app/',
+    status: 'completed',
+    featured: true,
+  },
+];
 
-export interface SkillCategory {
-  title: string;
-  icon: string;
-  gradient: string;
-  skills: Skill[];
-}
-
-export interface Hobby {
-  id: string;
-  title: string;
-  description: string;
-  icon: string;
-  accent: string;
-}
-
-export interface SiteConfig {
-  name: string;
-  headline: string;
-  university: string;
-  campus: string;
-  degree: string;
-  specialization: string;
-  expectedGraduation: string;
-  currentLocation: string;
-  personalEmail: string;
-  universityEmail: string;
-  phone: string;
-  linkedinUrl: string;
-  githubUrl: string;
-  resumePath: string;
-  profileImagePath: string;
-  logoPath: string;
-  roles: string[];
-  heroIntroduction: string;
-}
+export default projects;
